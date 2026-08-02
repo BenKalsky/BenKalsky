@@ -8,10 +8,10 @@ After 15+ years of building systems that hold up in production, today I help tec
 
 ## What I Do
 
-🤖 **AI agents & automations** — digital workers with real permissions, audit logs and human oversight
-🔌 **MCP servers** — connecting AI to the systems businesses actually run on (billing, hosting, CMS, ads)
-⚡ **Agentic development** — AI writes most of the code; engineering discipline makes it shippable
-🛠️ **Web & WordPress heritage** — the 15-year foundation everything else stands on
+🤖 **AI agents & automations** — digital workers with real permissions, audit logs and human oversight  
+🔌 **MCP servers** — connecting AI to the systems businesses actually run on (billing, hosting, CMS, ads)  
+⚡ **Agentic development** — AI writes most of the code; engineering discipline makes it shippable  
+🛠️ **Web & WordPress heritage** — the 15-year foundation everything else stands on  
 
 ## Live Products (built agentically)
 
