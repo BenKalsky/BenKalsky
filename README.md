@@ -27,9 +27,9 @@ After 15+ years of building systems that hold up in production, today I help tec
 
 **MCP servers:** [sumit-mcp](https://github.com/Digitizers/sumit-mcp) (Israeli invoicing) · [cloudways-mcp](https://github.com/Digitizers/cloudways-mcp) · [hostinger-mcp](https://github.com/Digitizers/hostinger-mcp) · [elementor-mcp](https://github.com/Digitizers/elementor-mcp) · [aura-mcp](https://github.com/Digitizers/aura-mcp) · [meta-ads-mcp](https://github.com/Digitizers/meta-ads-mcp)
 
-**Agent tooling:** [agent-skills](https://github.com/Digitizers/agent-skills) · [Notary](https://github.com/Digitizers/Notary) · [notary-memory-kit](https://github.com/Digitizers/notary-memory-kit) · [deepclaw-openclaw](https://github.com/Digitizers/deepclaw-openclaw) · [digitizer-pro-tools](https://github.com/Digitizers/digitizer-pro-tools)
+**Agent tooling:** [agent-skills](https://github.com/Digitizers/agent-skills) · [Notary](https://github.com/Digitizers/Notary) · [notary-memory-kit](https://github.com/Digitizers/notary-memory-kit) · [deepclaw-openclaw](https://github.com/Digitizers/deepclaw-openclaw)
 
-**WordPress & web:** [wordpress-api-pro](https://github.com/Digitizers/wordpress-api-pro) · [SiteAgent](https://wordpress.org/plugins/digitizer-site-worker/) (WP.org) · [siteagent-elementor-studio](https://github.com/Digitizers/siteagent-elementor-studio) · [sumit-api](https://github.com/Digitizers/sumit-api) + [sumit-react](https://github.com/Digitizers/sumit-react) · [RTL Support for VS Code](https://marketplace.visualstudio.com/items?itemName=Digitizers.rtl-support)
+**WordPress & web:** [wordpress-api-pro](https://github.com/Digitizers/wordpress-api-pro) · [SiteAgent](https://wordpress.org/plugins/digitizer-site-worker/) (WP.org) · [siteagent-elementor-studio](https://github.com/Digitizers/siteagent-elementor-studio) · [sumit-api](https://github.com/Digitizers/sumit-api) · [sumit-react](https://github.com/Digitizers/sumit-react) · [digitizer-pro-tools](https://github.com/Digitizers/digitizer-pro-tools) (WP toolbox, 9 modules) · [RTL Support for VS Code](https://marketplace.visualstudio.com/items?itemName=Digitizers.rtl-support)
 
 ## Notable Clients
 
