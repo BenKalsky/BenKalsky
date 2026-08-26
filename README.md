@@ -25,7 +25,7 @@ After 15+ years of building systems that hold up in production, today I help tec
 
 ## Open Source
 
-**MCP servers:** [sumit-mcp](https://github.com/Digitizers/sumit-mcp) (Israeli invoicing) · [cloudways-mcp](https://github.com/Digitizers/cloudways-mcp) · [hostinger-mcp](https://github.com/Digitizers/hostinger-mcp) · [elementor-mcp](https://github.com/Digitizers/elementor-mcp) · [aura-mcp](https://github.com/Digitizers/aura-mcp) · [meta-ads-mcp](https://github.com/Digitizers/meta-ads-mcp)
+**MCP servers:** [sumit-mcp](https://github.com/Digitizers/sumit-mcp) (Israeli invoicing) · [cloudways-mcp](https://github.com/Digitizers/cloudways-mcp) · [hostinger-mcp](https://github.com/Digitizers/hostinger-mcp) · [bunny-mcp](https://github.com/Digitizers/bunny-mcp) (CDN and edge delivery) · [elementor-mcp](https://github.com/Digitizers/elementor-mcp) · [aura-mcp](https://github.com/Digitizers/aura-mcp) · [meta-ads-mcp](https://github.com/Digitizers/meta-ads-mcp)
 
 **Agent tooling:** [agent-skills](https://github.com/Digitizers/agent-skills) · [Notary](https://github.com/Digitizers/Notary) · [notary-memory-kit](https://github.com/Digitizers/notary-memory-kit) · [deepclaw-openclaw](https://github.com/Digitizers/deepclaw-openclaw)
 
